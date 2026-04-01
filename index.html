@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício</title>
+</head>
+<body>
+
+  <!-- CONTADOR -->
+  <h1 id="valor">0</h1>
+  <button onclick="diminuir()">-</button>
+  <button onclick="aumentar()">+</button>
+
+  <!-- SISTEMA DE <p> -->
+  <h2>Adicionar Parágrafos</h2>
+  <input type="text" id="textoP" placeholder="Digite algo">
+  <button onclick="adicionarP()">Adicionar</button>
+  <div id="container"></div>
+
+  <p>Caracteres (sem espaço): <span id="contador">0</span></p>
+
+  <!-- SISTEMA DE LISTA -->
+  <h2>Adicionar Lista</h2>
+  <select id="tipoLista">
+    <option value="ul">Lista não ordenada</option>
+    <option value="ol">Lista ordenada</option>
+  </select>
+
+  <input type="text" id="textoLista" placeholder="Digite um item">
+  <button onclick="adicionarLista()">Adicionar</button>
+  <div id="cont"></div>
+
+
+  <!-- RESET -->
+  <button onclick="limparTudo()">Limpar tudo</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
